@@ -25,4 +25,12 @@ def test_classer_surpoids():
 
 
 def test_classer_obesite():
-    assert classer_imc(32.0) == "Obésité"
+    assert classer_imc(32.0) == "Obésité modéré"
+
+
+def test_classer_obesite_severe():
+    assert classer_imc(37.0) == "Obésité sévère"
+
+
+def test_classer_obesite_massive():
+    assert classer_imc(42.0) == "Obésité massive"

@@ -7,6 +7,10 @@ numéros de version selon le [versionnage sémantique](https://semver.org/lang/f
 
 ### Ajouté
 
+### Modifié
+
+- L'obésité est détaillée en trois classes dans le rapport : modérée, sévère et massive.
+
 ## [0.1.0] - 2026-11-02
 
 ### Ajouté
