@@ -34,6 +34,15 @@ def construire_rapport(patients: list[Patient]) -> str:
         lignes.append(f"  Attention : {non_converties} glycémie(s) dans une unité non prise en charge")
     n_elevees = sum(1 for g in glycemies if g >= 126)
     lignes.append(f"Glycémies >= 126 mg/dL : {n_elevees}")
+    lignes.append("")
+
+    lignes.append("Répartition par service :")
+    imcs_par_service: dict[str, list[float]] = {}
+    for patient, imc in zip(patients, imcs):
+        imcs_par_service.setdefault(patient.service, []).append(imc)
+    for service, valeurs in sorted(imcs_par_service.items()):
+        moyenne = sum(valeurs) / len(valeurs)
+        lignes.append(f"  - {service} : {len(valeurs)} patient(s), IMC moyen {moyenne:.1f}")
     return "\n".join(lignes)
 
 

@@ -7,6 +7,8 @@ numéros de version selon le [versionnage sémantique](https://semver.org/lang/f
 
 ### Ajouté
 
+- Répartition par service (nombre de patients et IMC moyen) à la fin du rapport.
+
 ## [0.1.0] - 2026-11-02
 
 ### Ajouté
