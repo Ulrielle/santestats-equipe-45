@@ -4,8 +4,12 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) ;
 numéros de version selon le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Non publié]
+- Centralisation du seuil d'hyperglycémie et ajout de deux tests unitaires.
 
 ### Ajouté
+
+- Conversion des glycémies exprimées en g/L vers le mg/dL (issue 1).
+- Ajout d'une catégorie pour les IMC supérieurs ou égaux à 40, nommée « Obésité massive » (issue 3).
 
 ### Modifié
 
@@ -18,3 +22,5 @@ numéros de version selon le [versionnage sémantique](https://semver.org/lang/f
 - Calcul et classification de l'IMC.
 - Conversion des glycémies mg/dL et mmol/L vers mg/dL.
 - Chargement de la cohorte synthétique et rapport en ligne de commande.
+
+
