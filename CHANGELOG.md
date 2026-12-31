@@ -9,7 +9,11 @@ numéros de version selon le [versionnage sémantique](https://semver.org/lang/f
 ### Ajouté
 
 - Conversion des glycémies exprimées en g/L vers le mg/dL (issue 1).
-- Ajout de la catégorie « Obésité morbide » (IMC supérieur ou égal à 40).
+- Ajout d'une catégorie pour les IMC supérieurs ou égaux à 40, nommée « Obésité massive » (issue 3).
+
+### Modifié
+
+- L'obésité est détaillée en trois classes dans le rapport : modérée, sévère et massive.
 
 ## [0.1.0] - 2026-11-02
 
