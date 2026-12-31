@@ -1,10 +1,10 @@
 """Harmonisation des glycémies vers une unité unique : le mg/dL."""
 
 # Facteurs de conversion vers le mg/dL.
-# 1 mmol/L de glucose = 18,016 mg/dL (masse molaire du glucose : 180,16 g/mol).
+# 1 mmol/L de glucose = 18 mg/dL (masse molaire du glucose : 180,16 g/mol).
 FACTEURS_VERS_MG_DL = {
     "mg/dL": 1.0,
-    "mmol/L": 18.016,
+    "mmol/L": 18,
     "g/L": 100.0,
 }
 
