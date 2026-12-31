@@ -7,6 +7,7 @@ numéros de version selon le [versionnage sémantique](https://semver.org/lang/f
 - Centralisation du seuil d'hyperglycémie et ajout de deux tests unitaires.
 
 ### Ajouté
+- Ajout de trois règles d’équipe dans CONTRIBUTING.md.
 
 - Répartition par service (nombre de patients et IMC moyen) à la fin du rapport.
 - Conversion des glycémies exprimées en g/L vers le mg/dL (issue 1).
