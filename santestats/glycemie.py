@@ -17,3 +17,10 @@ def convertir_en_mg_dl(valeur: float, unite: str) -> float:
     if unite not in FACTEURS_VERS_MG_DL:
         raise ValueError(f"Unité non prise en charge : {unite!r}")
     return round(valeur * FACTEURS_VERS_MG_DL[unite], 1)
+
+
+SEUIL_DIABETE_MG_DL = 126
+
+
+def est_hyperglycemie(valeur_mg_dl: float) -> bool:
+    return valeur_mg_dl >= SEUIL_DIABETE_MG_DL

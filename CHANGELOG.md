@@ -4,6 +4,7 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) ;
 numéros de version selon le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Non publié]
+- Centralisation du seuil d'hyperglycémie et ajout de deux tests unitaires.
 
 ### Ajouté
 
