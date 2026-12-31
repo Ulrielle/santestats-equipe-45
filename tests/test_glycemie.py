@@ -1,7 +1,7 @@
 import pytest
 
-from santestats.glycemie import convertir_en_mg_dl
-
+from santestats.glycemie import convertir_en_mg_dl 
+from santestats.glycemie import est_hyperglycemie
 
 def test_mg_dl_inchange():
     assert convertir_en_mg_dl(110, "mg/dL") == 110.0
@@ -14,3 +14,11 @@ def test_mmol_vers_mg_dl():
 def test_unite_inconnue():
     with pytest.raises(ValueError):
         convertir_en_mg_dl(1.1, "unités")
+
+
+def test_est_hyperglycemie_au_seuil():
+    assert est_hyperglycemie(126) is True
+
+
+def test_est_hyperglycemie_sous_le_seuil():
+    assert est_hyperglycemie(125.9) is False
