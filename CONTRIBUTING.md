@@ -76,6 +76,6 @@ Chaque PR ajoute une ligne dans `CHANGELOG.md`, section `## [Non publié]`.
 
 ## 7. Règles propres à l'équipe
 
-_À compléter par l'équipe en fin de TD (partie 3) : ce que vous avez décidé de garder, changer ou ajouter._
-
--
+- Personne ne fusionne sa propre PR sans au moins une approbation.
+- Une PR ne traite qu’une seule issue.
+- Les branches sont nommées numéro-description-courte.
